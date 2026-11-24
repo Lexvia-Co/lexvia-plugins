@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "federal-register": {
+      "command": "node",
+      "args": ["servers/federal-register/dist/server.cjs"],
+      "cwd": "."
+    },
+    "xiaohongshu": {
+      "command": "node",
+      "args": ["servers/xiaohongshu/dist/server.cjs"],
+      "cwd": "."
+    }
+  }
+}

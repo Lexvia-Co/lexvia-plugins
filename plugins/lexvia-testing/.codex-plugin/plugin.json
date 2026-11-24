@@ -1,8 +1,9 @@
 {
   "name": "lexvia-testing",
-  "version": "0.1.3",
+  "version": "0.3.0",
   "description": "company-wide plugin for testing skills and capabilities.",
   "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Development",
     "logo": "./assets/Lexvia_logo.png",

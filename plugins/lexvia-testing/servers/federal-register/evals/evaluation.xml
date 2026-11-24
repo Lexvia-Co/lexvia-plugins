@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<evaluation>
+  <!-- https://www.legislation.gov.au/F1996B03551/2024-12-07/details -->
+  <qa_pair>
+    <question>A migration file concerns 7 December 2024. Identify the principal Migration Regulations 1994 and look up the compilation covering that day. What compilation Register ID should the file cite?</question>
+    <answer>F2024C01266</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C1958A00062/2024-07-01/details -->
+  <qa_pair>
+    <question>An editor is checking the Migration Act 1958 as at 2 July 2024. How many calendar days elapsed from the start of that compilation’s effective period to its registration? Give a whole number.</question>
+    <answer>2</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/F2018L00284/latest/versions (C03 and C04) -->
+  <qa_pair>
+    <question>Two sponsorship files use the principal 2018 IMMI 18/033 instrument on annual market salary rates. Check the versions covering 6 and 7 December 2024. Which compilation Register ID should be cited on the later file?</question>
+    <answer>F2024C01273</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C2004A00275/2024-05-06 and https://www.legislation.gov.au/C2004A00275/2024-06-12 -->
+  <qa_pair>
+    <question>A family-law brief began on 10 June 2024 and was updated on 15 June. Look up the Family Law Act 1975 compilations for both dates. On what date between the two did the Register switch to the later compilation? Give YYYY-MM-DD.</question>
+    <answer>2024-06-12</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C2009A00028/2024-08-26/details -->
+  <qa_pair>
+    <question>A workplace review covers 1 September 2024. For how many calendar days in total did the Fair Work Act 2009 compilation covering that date apply? Count both the first and last day in the Register’s effective period.</question>
+    <answer>37</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C2004A03712/2018-02-22 and https://www.legislation.gov.au/C2004A03712/2018-07-01/details -->
+  <qa_pair>
+    <question>A privacy audit spans 30 June and 1 July 2018. Identify the Privacy Act 1988 versions for both dates and give the registration date of the newer compilation in YYYY-MM-DD format.</question>
+    <answer>2018-07-30</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C2004A04426/2023-10-18/details and https://www.legislation.gov.au/C2004A04426/2024-10-14/details -->
+  <qa_pair>
+    <question>An accessibility review covers 13 and 14 October 2024. Of the Disability Discrimination Act 1992 compilations for those days, which one had the longer interval between its effective start and registration? Give its compilation Register ID.</question>
+    <answer>C2023C00355</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C2007A00020/2024-10-14 and https://www.legislation.gov.au/C2004A04426/2024-10-14/details -->
+  <qa_pair>
+    <question>A public-information pack cites the Australian Citizenship Act 2007 and the Disability Discrimination Act 1992 as at 1 January 2025. Look up both compilations. Which had the earlier last day in its effective period? Give the full Act title including its year.</question>
+    <answer>Australian Citizenship Act 2007</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/F2018L00284/latest/versions (As made and C01) -->
+  <qa_pair>
+    <question>A salary methodology memo cites IMMI 18/033 for 15 November 2019. Check the principal instrument on that date and the day after. What Register ID identifies the version for the memo date?</question>
+    <answer>F2018L00284</answer>
+  </qa_pair>
+  <!-- https://www.legislation.gov.au/C2022A00037/asmade/details -->
+  <qa_pair>
+    <question>An archive lists the principal Climate Change Act 2022 on 12 September and 15 September 2022. Check the Register’s version record for each date. How many of those two dates have a version available? Give a whole number.</question>
+    <answer>1</answer>
+  </qa_pair>
+</evaluation>

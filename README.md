@@ -1,8 +1,8 @@
 # Plugin Marketplace
 
-A collection of reusable agent skills for legal research and documents, marketing
-and design, and development. Skills are grouped into three plugins: Legal,
-Marketing, and Development.
+Three plugins provide agent skills for legal research and documents, marketing
+and design, and development. The Development plugin also includes an MCP server
+for the Australian Federal Register of Legislation.
 
 ## Marketplace structure
 
@@ -11,6 +11,8 @@ Marketing, and Development.
 plugins/
   <plugin>/
     .codex-plugin/plugin.json      Plugin metadata and skill directory
+    .mcp.json                     MCP server launch configuration, where supplied
+    servers/                      MCP server sources and bundled runtime
     skills/
       <skill>/
         SKILL.md                  Purpose, invocation rules, and workflow
@@ -113,3 +115,28 @@ module and supply a photo; no animation is needed.
 
 The news skill lives in `news-aggregator/` and supports public-news research and
 content planning. Use `australia-migration-watch` for official policy-change alerts.
+
+### Federal Register of Legislation MCP server
+
+Enable the Development plugin with Node.js 20 or newer on your `PATH`. Codex
+starts the bundled server locally and the server queries the Australian Federal
+Register of Legislation over HTTPS. Public lookups require no API key.
+
+| Tool | Example |
+| --- | --- |
+| `frl_search_titles` | Search for “Migration Regulations 1994” and return matching title IDs and official links. |
+| `frl_get_version` | Find the version of title `F1996B03551` that applied on `2024-12-07` and return its official citation. |
+
+Run these commands from the repository root to rebuild and test the packaged server.
+
+```sh
+cd plugins/lexvia-testing/servers/federal-register
+npm ci
+npm test
+```
+
+To also verify both tools against the live Register, run `FRL_LIVE_TEST=1 npm test`
+in the same directory. The test searches for the Migration Regulations 1994,
+looks up 7 December 2024, and checks for compilation 270 (`F2024C01266`).
+For interactive tool discovery, connect MCP Inspector to `node dist/server.cjs`
+from that directory.
