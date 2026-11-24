@@ -1,0 +1,6 @@
+interface:
+  display_name: "Legal Case Story"
+  short_description: "Turn a sourced case outline into a story"
+  default_prompt: "Use $legal-case-story to turn this case outline into a story for my audience."
+policy:
+  allow_implicit_invocation: false

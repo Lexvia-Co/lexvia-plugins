@@ -1,0 +1,6 @@
+interface:
+  display_name: "Legal Case to Script"
+  short_description: "Turn a legal case file into a sourced shooting script"
+  default_prompt: "Use $legal-case-to-script to turn these case files into a short video script."
+policy:
+  allow_implicit_invocation: true

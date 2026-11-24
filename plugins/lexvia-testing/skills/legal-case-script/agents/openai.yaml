@@ -1,0 +1,6 @@
+interface:
+  display_name: "Legal Case Script"
+  short_description: "Turn a sourced case story into a timed shooting script"
+  default_prompt: "Use $legal-case-script to turn this case story into a timed shooting script."
+policy:
+  allow_implicit_invocation: false

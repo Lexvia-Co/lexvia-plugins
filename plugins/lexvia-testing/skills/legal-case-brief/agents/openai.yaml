@@ -1,0 +1,6 @@
+interface:
+  display_name: "Legal Case Brief"
+  short_description: "Build a source-cited outline from one case file collection"
+  default_prompt: "Use $legal-case-brief to create a source-cited outline from these case files."
+policy:
+  allow_implicit_invocation: false

@@ -111,10 +111,21 @@ module and supply a photo; no animation is needed.
 | `mcp-builder` | Build MCP servers that expose APIs and services through agent tools. | “Use $mcp-builder to expose this API through a TypeScript MCP server.” Supply API documentation and required operations. |
 | `australia-immigration-news` | Verify Australian immigration, study, and work news for Chinese topic banks or weekly digests. | “Use $australia-immigration-news to create this week's topic bank.” |
 | `humanizer` | Rewrite prose naturally without changing supported meaning or facts. | “Use Development's humanizer to edit this technical introduction.” |
+| `legal-case-to-script` | Turn a case folder into a timed shooting script with source notes. | “Turn these case files into a 90-second narrated video script for first-time applicants.” |
+| `legal-case-brief` | Build a cited case outline from the supplied records. | “Use $legal-case-brief on this case folder.” |
+| `legal-case-story` | Turn a cited outline into a narrative with a source-linked beat map. | “Use $legal-case-story with this case outline for a 90-second explainer for tenants.” |
+| `legal-case-script` | Turn a case story and its beat map into a shooting script. | “Use $legal-case-script with this story packet.” |
 | `pdf` | Read and manipulate PDFs, including extraction, merging, OCR, and forms. | “Use Development's pdf skill to make this scanned PDF searchable.” |
 
 The news skill lives in `news-aggregator/` and supports public-news research and
 content planning. Use `australia-migration-watch` for official policy-change alerts.
+
+Ask for a video script based on your case files, or name `$legal-case-to-script`,
+to run all three stages and receive the final Markdown script. For a single stage, explicitly name that skill and supply
+its input. The outline and story use the same [handoff format](plugins/lexvia-testing/skills/legal-case-to-script/references/handoff.md)
+in either mode. Scripts default to Simplified Chinese and use role labels for
+people. Supply the audience, video format, and target duration, or the workflow
+will ask for the missing choices.
 
 ### Federal Register of Legislation MCP server
 
