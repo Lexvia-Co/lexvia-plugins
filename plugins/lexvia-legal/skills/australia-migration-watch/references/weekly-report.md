@@ -24,12 +24,13 @@ These files record the monitoring start time, reported item IDs, report versions
 
 ## Content and PDF
 
-- Include only official, verified items with a displayed publication or update date after the monitoring baseline and within the reporting period. Pre-baseline publications remain context only, even if their effective date falls within the reporting period.
-- Repeat an item only for a material rule, effective-date, transition, or official-version change.
+- Include only official, verified Category A and Category B items with a displayed publication or update date after the monitoring baseline and within the reporting period. Pre-baseline publications remain context only, even if their effective date falls within the reporting period.
+- Present Category A under `本周政策／法规变化` and Category B under `本周重要官方公告与操作提醒`. Do not present Category B as a policy change.
+- Repeat an item only for a material rule, effective-date, transition, official-version, service status, required action or deadline change.
 - Put inaccessible or unverified items under an observations section; do not present them as confirmed.
-- Produce a PDF even if there is no verified material change.
+- Produce a PDF even if there is no verified eligible update. State `本周期未发现已核实的重大政策变化或重要官方操作公告` when both Category A and Category B are empty.
 - Use `references/logo template.docx` and write the PDF to `outputs/weekly/` in the user's project directory. Create that directory if needed.
-- Name reports `australia_migration_policy_weekly_YYYY-MM-DD_to_YYYY-MM-DD_v{version}.pdf`.
+- Name reports `australia_migration_updates_weekly_YYYY-MM-DD_to_YYYY-MM-DD_v{version}.pdf`.
 - Save the reporting range, item IDs, path, version, and visual-review outcome in the weekly state file.
 
 ## Codex Scheduled tasks
