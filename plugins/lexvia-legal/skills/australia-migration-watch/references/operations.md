@@ -8,6 +8,7 @@ Use this file for monitoring runs and periodic reports. One-off policy questions
 2. Check the Immigration and citizenship news archive for newly published articles, then relevant federal sources, state and territory nomination sources, and assessing-authority and English-rule sources.
 3. Open each potentially relevant news article and classify it A, B or C under `SKILL.md`. Compare official publication/update dates, prior verified facts, and sent alerts. Only items with an official displayed date after the baseline are candidates for new-update reporting. A changed timestamp or layout is not evidence of a policy change.
 4. Verify, classify, and report eligible Category A and B items. Items published before the baseline are context only, including when first discovered later or when their effective date falls after monitoring begins. Record source failures; never treat a failed fetch as no change.
+5. For each weekly report, also check the court and ART decision sources listed in `sources.md` for relevant decisions published in the reporting period. Record the date of decision and the publication date separately where available; when publication date is unavailable, disclose the uncertainty and do not claim the decision was newly published that week. Screen and verify selected decisions under `weekly-report.md`, compare prior reported case IDs, and record the sources checked and access limitations. This case check is separate from Category A/B alert monitoring and does not change its baseline rules.
 
 ## State requirements
 
