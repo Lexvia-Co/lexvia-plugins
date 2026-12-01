@@ -1,11 +1,11 @@
 ---
 name: australia-migration-watch
-description: Monitor material Australian immigration-policy changes from official sources and produce verified Chinese alerts and branded weekly PDF reports. Use for visa, skilled migration, state nomination, occupation, fee, English, and processing-rule updates; not for personal eligibility advice.
+description: Monitor material Australian migration-policy changes and important official service, process and operational updates from official sources; produce verified English alerts and branded weekly PDF reports. Use for visa, skilled migration, state nomination, occupation, fee, English, application-channel, system-outage and deadline updates; not for personal eligibility advice.
 ---
 
 # Australian Migration Policy Watch
 
-Verify public Australian migration-policy changes. Produce Chinese reader-facing output only when the task prompt requests it. Report facts only; never assess an individual's eligibility, prospects, or application strategy.
+Verify public Australian migration-policy changes and important official immigration-service updates. Write monitoring alerts in English by default. The language of weekly reports remains controlled by the report request. Report facts only; never assess an individual's eligibility, prospects, or application strategy.
 
 ## Sources, state, and scope
 
@@ -13,10 +13,22 @@ Verify public Australian migration-policy changes. Produce Chinese reader-facing
 - For monitoring runs, follow [operations](references/operations.md). For weekly reports and PDFs, follow [weekly-report](references/weekly-report.md). Codex Scheduled controls when a run occurs; this skill defines only the workflow and output rules.
 - Do not retain passports, visa numbers, ImmiAccount details, finances, or application documents.
 - Monitor material changes to allocations, program openings or closures, occupation lists and assessing authorities, visa eligibility and conditions, fees, English rules, state nomination, processing priorities, legislation, and transition arrangements.
+- Also monitor important operational updates that can change how or when a person can apply, manage an application or travel: ImmiAccount and SkillSelect changes, system outages, application-channel changes, biometric or health-processing arrangements, published application windows, invitation rounds, service shutdowns, and visa-holder action deadlines.
+- Do not treat a generic news story, campaign, ceremonial item, broad fraud reminder, page redesign, or ordinary processing-time movement as an eligible update unless it gives a specific affected cohort a required action, a service interruption, or a dated deadline.
+
+## Update categories and priority
+
+Classify every verified candidate before reporting it:
+
+| Category | Meaning | Examples | Alert treatment |
+|---|---|---|---|
+| A — policy or legal change | A change to a rule, legislative instrument, eligibility, visa condition, fee, allocation, occupation list, processing priority, state nomination setting, or transition rule. | A visa application rule changes; a Ministerial Direction commences. | Immediate alert if high-impact, or medium-impact with a deadline; include in weekly report. |
+| B — important official process or service update | No substantive visa rule change, but an affected cohort must act, use a changed channel, plan around an outage, or meet a published deadline. | SkillSelect moves to ImmiAccount; EOI portal downtime; biometrics channel becomes available for defined countries. | Immediate alert when there is a deadline, outage, application window, or a material action requirement; otherwise include in weekly report. |
+| C — general information | Official information that does not change a rule, service path, action, access or deadline. | General promotion, ceremonial news, broad non-specific reminder. | Do not alert. Exclude by default; include only as a clearly labelled optional digest item if requested. |
 
 ## Verification
 
-For every candidate change, confirm the official title and URL, publication/update date, effective date or deadline, affected cohort, and a reliable before/after difference. Use one of: effective, announced-not-effective, proposed, or unverified. Do not infer a difference from a page redesign, ordinary processing-time movement, commentary, or an inaccessible source.
+For every candidate, confirm the official title and URL, publication/update date, effective date or deadline (if any), affected cohort, category, and action required. For Category A, also confirm a reliable before/after difference. Use one of: effective, announced-not-effective, proposed, or unverified. Do not infer a policy difference from a page redesign, ordinary processing-time movement, commentary, or an inaccessible source.
 
 State nomination and a federal visa grant are separate outcomes. If a prior rule cannot be verified, say so rather than claiming a comparison.
 
@@ -28,23 +40,25 @@ On the first scheduled run, set the monitoring baseline to that run's Sydney tim
 
 ### Material-change alert
 
-Alert only for high-impact changes, or medium-impact changes with a deadline. Do not repeat an alert unless the rule, effective date, transition arrangement, or official version materially changes.
+Write all reader-facing monitoring alerts in English. Alert Category A only for high-impact changes, or medium-impact changes with a deadline. Alert Category B when it contains a deadline, system outage, application window, action requirement or other time-sensitive operational impact. Do not repeat an alert unless the rule, effective date, transition arrangement, required action, deadline, service status, or official version materially changes.
 
 ```markdown
-⚠️ [Visa/state/policy]: rule update
+⚠️ [Policy / official process notice]: concise title
 
-- Status: effective / effective YYYY-MM-DD / proposed / unverified
+- Category: A — policy or legal change / B — important official process or service update
+- Status: effective / effective YYYY-MM-DD / announced-not-effective / proposed / unverified
 - Published: YYYY-MM-DD; effective/deadline: YYYY-MM-DD or not stated
 - Affected: visa, occupation, state program, or cohort
-- Change: verified difference from the prior rule
-- Check: official condition, evidence, or deadline to confirm
+- Update: verified rule difference (Category A) or operational change (Category B)
+- Action: what the affected person needs to do, or “none stated”
+- Check: official condition, evidence, service window, or deadline to confirm
 
 [Official source](URL)
 ```
 
 ### Weekly PDF
 
-Include only verified changes first seen, updated, or effective in the reporting period. If none exists, produce the PDF with a clear no-verified-material-change statement. Do not fill it with old news.
+Include only verified Category A and B items first seen, updated, or effective in the reporting period. Separate them into “政策/法规变化” and “重要官方公告与操作提醒”. If neither exists, produce the PDF with a clear no-verified-eligible-update statement. Do not fill it with old news or Category C items.
 
 Use `references/logo template.docx` as the fixed company template. Store PDFs and state in the user's local project directory, never in the plugin directory. Render and inspect every page for the logo, localized text, page numbers, links, and overflow.
 

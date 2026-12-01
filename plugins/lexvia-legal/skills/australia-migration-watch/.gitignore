@@ -4,6 +4,10 @@ records/
 
 # Generated weekly reports.
 outputs/
+tmp/
+
+# Local link to a separate skill outside this project.
+.agents/skills/migration-community-signals
 
 # macOS Finder metadata.
 .DS_Store
