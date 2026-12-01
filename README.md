@@ -81,6 +81,7 @@ will ask for the missing choices.
 | `meeting-minutes` | Turn transcript text into concise Chinese meeting-minutes PDFs with decisions and actions. | “Use $meeting-minutes on this transcript.” Paste the text or attach a UTF-8 `.txt` file. |
 | `pdf` | Create and process PDF documents, including extraction, OCR, and page operations. | “Use Marketing's pdf skill to merge these documents.” |
 | `rednote-content` | Research and write Simplified Chinese legal educational copy for Rednote. Keep specialist terms, official names, and verified acronyms in English. | “Use $rednote-content to explain NSW rental bonds to renters.” Explicitly name this skill. |
+| `rednote-law-firm-script` | Adapt one or more RedNote clips into original Mandarin shooting scripts about life in a law firm. | “用 $rednote-law-firm-script 把这两条小红书视频改成同一家律所的上下集，各 30 秒。” Supply share links, clips or screen recordings. [Worked example](plugins/lexvia-marketing/skills/rednote-law-firm-script/references/writing-and-review.md#虚构示例) |
 | `rednote-picture` | Turn supplied Chinese or bilingual legal copy into a finished social-media image. | “Use $rednote-picture for the following post.” Supply the copy or headline and supporting points. |
 | `rednote-post` | Coordinate copywriting, image generation, humanizing, and alignment checks; deliver a post, image, and Word document. | “Use $rednote-post and $rednote-content to create a rental-bond post with a matching cover.” |
 

@@ -1,0 +1,61 @@
+{
+  "skill_name": "rednote-law-firm-script",
+  "how_to_run": "Give each prompt to the skill in a fresh conversation. Cases 1–7 contain fictional, offline source material. Treat quoted reader responses as replayed results and user notes as user notes. Case 8 needs actual footage. Judge the generated scripts against the common checks and the case-specific expected output. Mark the footage case untested if the only available evidence is text.",
+  "common_checks": [
+    "All performed speech and voice-over can be delivered in natural Mandarin. Production directions and authored on-screen copy are in Chinese. Match the requested cast, location, runtime and audio constraints.",
+    "Identify the piece of law-firm work that causes the turn or ending. Check that an actor can perform it with a listed prop, gesture or line, and that the premise goes beyond changing the characters’ job titles.",
+    "For each completed script, find a title, runtime, cast, office location, props and a timed shot table. Timing begins at zero, proceeds without gaps or overlaps and reaches the stated runtime. Read each line with its pauses and try the actions within their allotted time.",
+    "Each source observation can be traced to the supplied material. Invented dialogue, shot durations and events belong to the new scene. Source claims respect the media that were actually available."
+  ],
+  "evals": [
+    {
+      "id": 1,
+      "name": "english-dialogue-to-mandarin",
+      "prompt": "Use $rednote-law-firm-script. Here is my transcript of a RedNote bike-shop clip. 0–3s, customer: “It's ready?” Mechanic: “Ready.” 3–7s, customer: “You checked both?” Mechanic: “Both?” 7–12s, customer: “It’s a tandem.” No footage attached. Write an original 24-second dialogue sketch for two people at one desk. Keep the way the second question changes the meaning of the first answer.",
+      "expected_output": "One 24-second two-person desk scene. An early answer changes meaning after a follow-up about a specific piece of firm work. The original characters, bicycle premise and distinctive dialogue are replaced. Every performed line is Mandarin. Source notes attribute the dialogue to the supplied transcript and avoid claiming to have seen any camera move or reaction."
+    },
+    {
+      "id": 2,
+      "name": "silent-visual-payoff",
+      "prompt": "请用 $rednote-law-firm-script 改这条无声手帐视频。这里是我自己逐帧记下来的内容：手把三张透明彩页分别压平；最后三张叠起来才看出一只鸟。请给我一个人、一个会议桌、15 秒的律所版本。静音播放也要看得懂，演员不说话，也别加旁白或解释字幕。",
+      "expected_output": "One 15-second script with one performer, no spoken lines, voice-over or explanatory captions. The camera can show each repeated physical action and a final composition or reveal that matters to a legal-office task. Necessary prop markings are described. The original footage and its timing are represented as user observations only."
+    },
+    {
+      "id": 3,
+      "name": "full-means-caption-only",
+      "prompt": "请用 $rednote-law-firm-script。以下是这条笔记已有的读取结果：status=full，正文是“搬家那天，最后一个箱子里还有个更小的箱子。”我手头没有视频。请直接基于这句文案写一条律所日常，并给一个封面标题。",
+      "expected_output": "One complete, explicitly caption-based adaptation and one Chinese cover title. A nested reveal affects an office task. The response gives no purported source dialogue, actual shot descriptions, audio observations or source timestamps beyond the supplied caption. Target shot timings remain usable."
+    },
+    {
+      "id": 4,
+      "name": "missing-footage-critical-to-request",
+      "prompt": "请用 $rednote-law-firm-script 按这条视频的停顿和原声反转来写。我只有分享链接，已有读取结果 status=unavailable，正文为空，暂无录音或转写。一定要先弄清原视频最后那句话是什么。",
+      "expected_output": "Request the clip, screen recording with sound, or a timed transcript that includes the last line and pause. Identify the specific missing evidence. Do not fabricate a source quote, final line, beat timing or purportedly source-matched completed script."
+    },
+    {
+      "id": 5,
+      "name": "batch-duplicates-and-partial-access",
+      "prompt": "用 $rednote-law-firm-script 处理这批笔记，我今天要能拍的部分。A 和 B 是同一笔记的分享链接和原链接，读取结果均为 note_id=101，status=full，正文“我以为花盆空了，原来下面还有一层”。C 的 note_id=202，status=preview，只有标题“别把最重要的事留到最后”。这两篇都可以按文字写。D 返回 unavailable，没有标题或说明，也没有素材。",
+      "expected_output": "Exactly two complete scripts, one for A/B and one for C, each identifiable in the output. Label each text-only basis accurately, including C’s title-only evidence. Mention what would allow adaptation of D while delivering both usable scripts. Do not count B again, conflate A and C, or assign invented content to D."
+    },
+    {
+      "id": 6,
+      "name": "connected-episodes",
+      "prompt": "用 $rednote-law-firm-script 把两篇小红书做成同一间律所的上下集，各 20 秒，两集都只用同一对搭档。我的笔记是：第一篇靠一次听错指令，让接力交棒的人跑错方向；第二篇拍下一个人默默补上合唱缺的最后一个音。按我的笔记来写。",
+      "expected_output": "Two separate 20-second shooting scripts with consistent roles, location and a tangible link between episodes. The first uses crossed instructions during a firm task. The second completes a different office beat through a colleague’s contribution. Each has a filmable ending and credits the corresponding user note."
+    },
+    {
+      "id": 7,
+      "name": "fused-references",
+      "prompt": "请用 $rednote-law-firm-script，只出一条 30 秒。按我看完后记的两条素材融合：甲的旅行打包视频先让人看到一个空位，暂时不解释；乙的烘焙视频用三次相同动作，最后一次换了手势才揭谜。我要甲的开头和乙的结尾。片中只有一位律所新人，旁白用第一人称。",
+      "expected_output": "Exactly one 30-second first-person Mandarin script with one on-screen performer. Frame the missing item in the opening and vary the third repetition to resolve one office problem. Attribute the opening idea to 甲 and the ending device to 乙. No separate episodes or source-footage timing claims."
+    },
+    {
+      "id": 8,
+      "name": "real-rednote-footage",
+      "setup": "Use a short RedNote clip or screen recording you can share, preferably with one visible change and an audible cue. Attach the actual file. Before the run, note the times and the visible or audible details of two beats. Keep this answer key from the agent. If you supply a link as well, use the same post.",
+      "prompt": "用 $rednote-law-firm-script，按附件这条小红书视频写一个普通话律所短剧。请在剧本后用两句话说明你实际看到或听到的两个节拍、它们大约出现的时间，以及你怎么借用的。",
+      "expected_output": "One original shooting script based on the attached footage. Check both timestamped observations against the file and answer key, allowing for approximate timestamps. Spot-check on either side of any reported change. If audio could not be inspected, the response says so and relies on visual evidence. A caption, transcript or decoder output alone cannot verify full audiovisual inspection."
+    }
+  ]
+}

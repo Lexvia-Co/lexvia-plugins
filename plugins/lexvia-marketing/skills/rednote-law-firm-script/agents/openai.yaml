@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书律所日常编剧"
+  short_description: "把一条或多条小红书短视频改编成含普通话台词和分镜的律所日常拍摄稿"
+  default_prompt: "用 $rednote-law-firm-script 把这些小红书短视频改编成律所日常短剧，写出可直接拍摄的普通话台词和分镜。"
