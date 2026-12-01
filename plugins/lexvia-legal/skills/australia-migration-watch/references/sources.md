@@ -18,6 +18,13 @@ Check only sources relevant to the candidate. A page update without a confirmed 
 - [Federal Register of Legislation](https://www.legislation.gov.au/)
 - [Australian Government Budget](https://budget.gov.au/) — a lead only until confirmed by an implementing official source.
 
+## Court and tribunal decisions for weekly reports
+
+- Check the official [Federal Court of Australia judgments](https://www.judgments.fedcourt.gov.au/) for publicly available relevant migration judgments, including Full Court judgments where relevant.
+- Check the official [Federal Circuit and Family Court of Australia judgments](https://www.fcfcoa.gov.au/judgments) for relevant migration judgments where accessible; follow the court's links to the original reasons.
+- Check the [Administrative Review Tribunal](https://www.art.gov.au/) for its publicly available decisions and decision-publication resources. Not every ART decision is necessarily published. Record the source and coverage actually checked; do not imply comprehensive access to all decisions.
+- Search tools, digests and commentary may identify leads, but verify the relevant reasons against an official court or tribunal decision or an official publication of those reasons before reporting. If the original cannot be accessed, do not present the case as verified.
+
 ## State and territory nomination
 
 - [NSW visas and migration](https://www.nsw.gov.au/visas-and-migration)

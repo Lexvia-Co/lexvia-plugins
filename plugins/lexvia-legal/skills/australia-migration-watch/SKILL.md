@@ -14,6 +14,7 @@ Verify public Australian migration-policy changes and important official immigra
 - Do not retain passports, visa numbers, ImmiAccount details, finances, or application documents.
 - Monitor material changes to allocations, program openings or closures, occupation lists and assessing authorities, visa eligibility and conditions, fees, English rules, state nomination, processing priorities, legislation, and transition arrangements.
 - Also monitor important operational updates that can change how or when a person can apply, manage an application or travel: ImmiAccount and SkillSelect changes, system outages, application-channel changes, biometric or health-processing arrangements, published application windows, invitation rounds, service shutdowns, and visa-holder action deadlines.
+- For weekly reports, also check relevant publicly available federal court judgments and ART decisions using the separate case-monitoring workflow in [weekly-report](references/weekly-report.md). Case selection and status are distinct from Category A and B change alerts; do not treat a decision as a new policy or give individual legal advice.
 - Do not treat a generic news story, campaign, ceremonial item, broad fraud reminder, page redesign, or ordinary processing-time movement as an eligible update unless it gives a specific affected cohort a required action, a service interruption, or a dated deadline.
 
 ## Update categories and priority
@@ -58,7 +59,7 @@ Write all reader-facing monitoring alerts in English. Alert Category A only for 
 
 ### Weekly PDF
 
-Include only verified Category A and B items first seen, updated, or effective in the reporting period. Separate them into “政策/法规变化” and “重要官方公告与操作提醒”. If neither exists, produce the PDF with a clear no-verified-eligible-update statement. Do not fill it with old news or Category C items.
+Follow the eligibility and baseline rules in `references/weekly-report.md`. Organize the report by legal or visa topic, distinguishing Category A policy/legal changes from Category B operational notices within each topic. Begin with a short highlights section, then use What Changed, Client Impact and Practical Action for substantive entries. If neither category has an eligible verified update, produce the PDF with a clear no-verified-eligible-update statement. Do not fill it with old news or Category C items.
 
 Use `references/logo template.docx` as the fixed company template. Store PDFs and state in the user's local project directory, never in the plugin directory. Render and inspect every page for the logo, localized text, page numbers, links, and overflow.
 
