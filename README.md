@@ -49,12 +49,23 @@ each `SKILL.md` contains the detailed requirements.
 | `australian-minimum-pay` | Research statutory minimum pay, award coverage, and classifications. | “Use $australian-minimum-pay for a Sydney retail assistant.” Include duties and employer industry if known. |
 | `fill-form` | Fill a draft PDF from document evidence, with citations and a gaps report. | “Use $fill-form with this blank PDF and evidence folder.” Identify the intended subject. |
 | `humanizer` | Make prose sound natural while preserving its meaning and facts. | “Use Legal's humanizer to edit this explanation.” Supply the draft. |
+| `legal-case-to-script` | Turn a case folder into a timed shooting script with source notes. | “Turn these case files into a 90-second narrated video script for first-time applicants.” |
+| `legal-case-brief` | Build a cited case outline from the supplied records. | “Use $legal-case-brief on this case folder.” |
+| `legal-case-story` | Turn a cited outline into a narrative with a source-linked beat map. | “Use $legal-case-story with this case outline for a 90-second explainer for tenants.” |
+| `legal-case-script` | Turn a case story and its beat map into a shooting script. | “Use $legal-case-script with this story packet.” |
 | `market-salary-test` | Research Australian market salaries and recommend a sourced base-salary range and target. | “Use $market-salary-test for a Melbourne software engineer with five years' experience.” |
 | `org-chart` | Create an organization chart in a Word document from reporting relationships. | “Use $org-chart with this reporting hierarchy.” Supply roles and any labels to include. |
 | `pdf` | Read, create, extract, merge, split, OCR, and fill PDFs. | “Use Legal's pdf skill to extract tables from these PDFs.” |
 
 Minimum-pay research and market-salary benchmarking are separate workflows.
 `fill-form` prepares drafts; it does not sign or submit forms.
+
+Ask for a video script based on your case files, or name `$legal-case-to-script`,
+to run all three stages and receive the final Markdown script. For a single stage, explicitly name that skill and supply
+its input. The outline and story use the same [handoff format](plugins/lexvia-legal/skills/legal-case-to-script/references/handoff.md)
+in either mode. Scripts default to Simplified Chinese and use role labels for
+people. Supply the audience, video format, and target duration, or the workflow
+will ask for the missing choices.
 
 ## Marketing skills
 
@@ -65,12 +76,16 @@ Minimum-pay research and market-salary benchmarking are separate workflows.
 | `marketing-ideas` | Generate marketing ideas, channel strategies, and growth experiments. | “Use $marketing-ideas for a budgeting app with a small launch budget.” |
 | `ai-image-creator` | Develop image prompts, visual concepts, and social-content asset plans. | “Use $ai-image-creator to plan three product-launch visuals.” Supply the product and target platform. |
 | `au-discount-info` | Verify current and upcoming Australian deals against official sources. Show PNG calendars and category cards in chat and bundle them in a ZIP. | “Use $au-discount-info to find current electronics deals in Australia.” Include a location, category, or retailer if relevant. |
+| `australia-immigration-news` | Verify Australian immigration, study, and work news for Chinese topic banks or weekly digests. | “Use $australia-immigration-news to create this week's topic bank.” |
 | `humanizer` | Edit AI-sounding prose while preserving facts and the writer's voice. | “Use Marketing's humanizer to revise this landing-page copy.” |
 | `meeting-minutes` | Turn transcript text into concise Chinese meeting-minutes PDFs with decisions and actions. | “Use $meeting-minutes on this transcript.” Paste the text or attach a UTF-8 `.txt` file. |
 | `pdf` | Create and process PDF documents, including extraction, OCR, and page operations. | “Use Marketing's pdf skill to merge these documents.” |
 | `rednote-content` | Research and write Simplified Chinese legal educational copy for Rednote. Keep specialist terms, official names, and verified acronyms in English. | “Use $rednote-content to explain NSW rental bonds to renters.” Explicitly name this skill. |
 | `rednote-picture` | Turn supplied Chinese or bilingual legal copy into a finished social-media image. | “Use $rednote-picture for the following post.” Supply the copy or headline and supporting points. |
 | `rednote-post` | Coordinate copywriting, image generation, humanizing, and alignment checks; deliver a post, image, and Word document. | “Use $rednote-post and $rednote-content to create a rental-bond post with a matching cover.” |
+
+The news skill lives in `news-aggregator/` and supports public-news research and
+content planning. Use `australia-migration-watch` for official policy-change alerts.
 
 `rednote-content` requires an explicit user request naming it, including when used
 within a complete post workflow. Use `rednote-picture` for image-only requests and
@@ -109,23 +124,8 @@ module and supply a photo; no animation is needed.
 | Skill | Overview | Example request / inputs |
 | --- | --- | --- |
 | `mcp-builder` | Build MCP servers that expose APIs and services through agent tools. | “Use $mcp-builder to expose this API through a TypeScript MCP server.” Supply API documentation and required operations. |
-| `australia-immigration-news` | Verify Australian immigration, study, and work news for Chinese topic banks or weekly digests. | “Use $australia-immigration-news to create this week's topic bank.” |
 | `humanizer` | Rewrite prose naturally without changing supported meaning or facts. | “Use Development's humanizer to edit this technical introduction.” |
-| `legal-case-to-script` | Turn a case folder into a timed shooting script with source notes. | “Turn these case files into a 90-second narrated video script for first-time applicants.” |
-| `legal-case-brief` | Build a cited case outline from the supplied records. | “Use $legal-case-brief on this case folder.” |
-| `legal-case-story` | Turn a cited outline into a narrative with a source-linked beat map. | “Use $legal-case-story with this case outline for a 90-second explainer for tenants.” |
-| `legal-case-script` | Turn a case story and its beat map into a shooting script. | “Use $legal-case-script with this story packet.” |
 | `pdf` | Read and manipulate PDFs, including extraction, merging, OCR, and forms. | “Use Development's pdf skill to make this scanned PDF searchable.” |
-
-The news skill lives in `news-aggregator/` and supports public-news research and
-content planning. Use `australia-migration-watch` for official policy-change alerts.
-
-Ask for a video script based on your case files, or name `$legal-case-to-script`,
-to run all three stages and receive the final Markdown script. For a single stage, explicitly name that skill and supply
-its input. The outline and story use the same [handoff format](plugins/lexvia-testing/skills/legal-case-to-script/references/handoff.md)
-in either mode. Scripts default to Simplified Chinese and use role labels for
-people. Supply the audience, video format, and target duration, or the workflow
-will ask for the missing choices.
 
 ### Federal Register of Legislation MCP server
 
