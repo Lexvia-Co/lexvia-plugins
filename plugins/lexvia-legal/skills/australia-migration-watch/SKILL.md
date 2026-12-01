@@ -5,7 +5,7 @@ description: Monitor material Australian migration-policy changes and important 
 
 # Australian Migration Policy Watch
 
-Verify public Australian migration-policy changes and important official immigration-service updates. Write monitoring alerts in English by default. The language of weekly reports remains controlled by the report request. Report facts only; never assess an individual's eligibility, prospects, or application strategy.
+Verify public Australian migration-policy changes and important official immigration-service updates. Write monitoring alerts and weekly reports in English by default; follow an explicit language request. Report facts and general practice implications only; never assess an individual's eligibility, prospects, or application strategy.
 
 ## Sources, state, and scope
 
@@ -59,8 +59,8 @@ Write all reader-facing monitoring alerts in English. Alert Category A only for 
 
 ### Weekly PDF
 
-Follow the eligibility and baseline rules in `references/weekly-report.md`. Organize the report by legal or visa topic, distinguishing Category A policy/legal changes from Category B operational notices within each topic. Begin with a short highlights section, then use What Changed, Client Impact and Practical Action for substantive entries. If neither category has an eligible verified update, produce the PDF with a clear no-verified-eligible-update statement. Do not fill it with old news or Category C items.
+Follow the eligibility, baseline and colleague-facing brief format in `references/weekly-report.md`. Prioritize developments by practical impact, distinguish Category A policy/legal changes from Category B operational notices, and use What Changed, Client Impact and Practical Action for substantive entries. If neither category has an eligible verified update, produce the PDF with a clear no-verified-eligible-update statement. Do not fill it with old news or Category C items.
 
 Use `references/logo template.docx` as the fixed company template. Store PDFs and state in the user's local project directory, never in the plugin directory. Render and inspect every page for the logo, localized text, page numbers, links, and overflow.
 
-Append the requested-language disclaimer: this is public policy information, not migration or legal advice; readers must rely on the official source and their own circumstances.
+The brief is for internal staff. Do not append a generic legal-advice disclaimer or a standalone search-scope and limitations section. Where a material source or conclusion could not be verified, briefly qualify the affected finding in context.
