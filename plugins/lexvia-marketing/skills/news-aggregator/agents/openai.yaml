@@ -1,0 +1,4 @@
+interface:
+  display_name: "Australian Immigration News Topics"
+  short_description: "Chinese-language immigration news topics"
+  default_prompt: "Use $australia-immigration-news to research the latest week's Australian immigration news and produce 12–20 verified Chinese-language social media topics."
