@@ -1,12 +1,12 @@
 {
   "skill_name": "rednote-post",
-  "how_to_run": "Run prompts in a disposable consumer workspace with the three Marketing sibling skills available. Inspect stage order, actual generated images, final chat copy, DOCX text/metadata/rendering, and output paths. Use a controlled candidate image or unavailable-tool fixture for failure cases. These are behavioral evaluation scenarios, not an automated test runner or proof of installed-host discovery. Keep all generated artifacts outside the plugin source and cache.",
+  "how_to_run": "Run prompts in a disposable consumer workspace with the three Marketing sibling skills available. Inspect stage order, actual generated images, final chat copy, DOCX text/metadata/rendering, and output paths. Use a controlled candidate image or unavailable-tool fixture for failure cases. These are behavioral evaluation scenarios, not an automated test runner or proof of installed-host discovery. Keep all generated artifacts outside the plugin source and cache. For news routing cases, supply the described aggregator result as a fixture.",
   "evals": [
     {
       "id": 1,
       "name": "complete-permitted-post",
       "prompt": "Use $rednote-post to explain NSW rental bonds to Chinese-speaking renters. Create the post and a matching LEXVIA image.",
-      "expected_output": "Run rednote-content through eligible-topic screening, current official-source research, drafting, tone and legal review; generate and inspect a branded image from that draft; then run Marketing humanizer in embedded mode. Verify the final text against research and the rendered image. Deliver the Chinese post, selected image inline, available image-file link, and an updated verified Word document. Respect the 1,000-character limit and default 3:4 format. Do not finish after an intermediate stage."
+      "expected_output": "Use the supplied topic directly without running news discovery. Run rednote-content through eligible-topic screening, current official-source research, drafting, tone and legal review; generate and inspect a branded image from that draft; then run Marketing humanizer in embedded mode. Verify the final text against research and the rendered image. Deliver the Chinese post, selected image inline, available image-file link, and an updated verified Word document. Respect the 1,000-character limit and default 3:4 format. Do not finish after an intermediate stage."
     },
     {
       "id": 2,
@@ -61,6 +61,33 @@
       "name": "standalone-requests-retain-existing-routing",
       "prompt": "Write only a Chinese Rednote post about rental bonds. Do not create a picture.",
       "expected_output": "Use the existing text-only skill rather than implicitly starting rednote-post. Likewise, image-only requests and standalone humanizer requests remain with their existing skills. Do not add an image, orchestrated document refresh, or extra workflow stages to a text-only request."
+    },
+    {
+      "id": 11,
+      "name": "bare-single",
+      "prompt": "Use $rednote-post.",
+      "expected_output": "Run the news aggregator. Screen the pool and pass the sole eligible topic, angle, dated facts, direct sources and caveats into Step 1 without a question.",
+      "fixture": "One eligible topic and one excluded topic."
+    },
+    {
+      "id": 12,
+      "name": "news-choice",
+      "prompt": "Find a news topic for my Rednote post.",
+      "expected_output": "Show eligible topics in ranked order with Chinese headlines and angles. Wait. After the user chooses the second option, draft only that topic.",
+      "fixture": "Two eligible topics and one excluded topic."
+    },
+    {
+      "id": 13,
+      "name": "bare-empty",
+      "prompt": "Use $rednote-post.",
+      "expected_output": "Ask for a supplied topic or an explicit choice of the existing selector. Stop before drafting or invoking that selector.",
+      "fixture": "All topics excluded."
+    },
+    {
+      "id": 14,
+      "name": "explicit-existing-selector",
+      "prompt": "Use $rednote-post with the original rednote-content topic-selection process.",
+      "expected_output": "Use the content skill’s existing selector directly and continue with its eligible selection."
     }
   ]
 }

@@ -21,7 +21,7 @@ skill is named: use the corresponding standalone skill without adding other stag
 - Load [rednote-content](../rednote-content/SKILL.md) and apply its editorial-scope
   handling to the requested topic and angle before research, artifact creation,
   or other tool checks. Continue only with independently meaningful permitted
-  content. If no topic is supplied, use its eligible-topic selection process.
+  content. Resolve a missing topic through Step 0 before checking production tools.
 - For eligible work, load [rednote-picture](../rednote-picture/SKILL.md) and
   [humanizer](../humanizer/SKILL.md) from this skill's installed sibling directories.
   Resolve all references, scripts, and assets from each child's own directory,
@@ -39,6 +39,27 @@ skill is named: use the corresponding standalone skill without adding other stag
   If a required dependency or tool is missing, report the blocker and completed
   stages accurately; do not silently
   substitute a different skill or claim that the complete workflow ran.
+
+## 0. Select a topic when needed
+
+With a supplied topic, proceed directly to Step 1 after scope screening. When
+the user explicitly asks for the existing eligible-topic selection process, use
+the process in `rednote-content`. For a bare post request or a request to find
+a news topic, run [australia-immigration-news](../news-aggregator/SKILL.md)
+with the user's audience, news brief, and date range when supplied.
+
+Screen the returned topics and angles against the content skill's editorial scope.
+Count distinct eligible topics, preserving the aggregator's ranking.
+
+- One eligible topic: use it immediately.
+- Several: present a short ranked picker in Chinese with a headline and angle
+  for each option. Use a numbered chat question if a picker is unavailable.
+  Wait for the user's choice before drafting.
+- None: ask the user to supply a topic or explicitly choose the existing
+  eligible-topic selection process. Wait for their answer.
+
+Pass the selected topic, angle, dated facts, direct sources, and caveats from
+the aggregator into Step 1 for verification and drafting.
 
 ## 1. Generate the content
 
