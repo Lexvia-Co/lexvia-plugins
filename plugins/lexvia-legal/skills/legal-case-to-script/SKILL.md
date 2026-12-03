@@ -14,4 +14,6 @@ Run the three stages below when the user asks for a video script based on legal 
 
 Follow the stage instructions from their own directories. At each handoff, repair a missing citation or qualification from the record when possible. Omit an unsupported detail if the rest is still accurate. Ask a focused question if the missing evidence prevents a faithful account. A case with an unknown outcome can still make a complete story.
 
+Review the spoken column on its own before delivery. If a listener needs the visuals or source notes to understand the dispute, the recorded reasoning or the last documented position, revise the narration within the requested runtime.
+
 Return only the finished Markdown shooting script, including its off-camera source notes. Keep the outline and story internal to the run.

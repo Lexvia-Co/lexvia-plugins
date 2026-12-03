@@ -13,6 +13,8 @@ Run standalone when the user explicitly names `$legal-case-story`, or as the sec
 2. Use the packet's language and audience. Ask for missing audience, format or target duration when needed to choose the focus and level of detail. State the one question the story will help that audience answer. A case with no decision can still explain what the parties disagree about and what remains open.
 3. Select the few events or decisions the audience needs to follow. For each, identify the actor, the concrete action and what changed. Use causal language when a cited claim supports that connection. Use chronology when the evidence establishes only sequence. Give the parties' material competing accounts room at the point where they differ.
 
+Build the central beat around what was at stake and where the accounts diverged. Name the concrete detail the decision-maker relied on, explain how they interpreted it, and trace the finding to its practical consequence. If reasons are missing, distinguish the recorded result from its unknown basis. For an unresolved matter, explain what each account would establish and where the record ends.
+
 ## Write the story packet
 
 - Write a beginning that poses the case question, a middle that shows the actions and the turning point, and an ending that reflects the last documented state. Use role labels such as “the tenant”, “the landlord” and “the tribunal” throughout audience-facing text. Apply the packet's disclosure restrictions to details that could identify someone indirectly.

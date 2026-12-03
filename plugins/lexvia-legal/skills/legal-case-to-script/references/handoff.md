@@ -30,6 +30,8 @@ Carry forward the common fields, including the full entries for every claim and 
 
 The row is illustrative. Each factual beat should resolve to the relevant claims and record passages. If a downstream user supplies an incomplete packet, recover missing information from accompanying materials where available or ask for the missing portion.
 
+Use the existing Story and Beats fields to carry the decisive evidence and the recorded reasoning together. Link each part to its own supporting claim as needed. A single beat can take several spoken sentences.
+
 ## Final shooting script
 
 Deliver one Markdown script with a title and a timed scene table. Include the opening hook in the first scene. Each row supplies a scene ID, time range, spoken words, visuals and on-screen text. Use continuous time ranges that fit the target duration. Apply role labels to audience-facing text and visuals.
