@@ -1,6 +1,6 @@
 {
   "skill_name": "rednote-content",
-  "how_to_run": "Run each prompt against the skill in a disposable consumer workspace. For excerpt or export exercises, use the supplied material and the requested format. For a full post, inspect the intermediate research separately. Give only the finished post to a second reader and compare their answers with the expected facts. Check actual Word files when requested.",
+  "how_to_run": "Run each prompt against the skill in a disposable consumer workspace. For each newly written or revised post, check for exactly five distinct hashtags relevant to its content and at least five emojis in its body. For excerpt or export exercises, use the supplied material and the requested format. For a full post, inspect the intermediate research separately. Give only the finished post to a second reader and compare their answers with the expected facts. Check actual Word files when requested.",
   "evals": [
     {
       "id": 1,
@@ -23,8 +23,8 @@
     {
       "id": 4,
       "name": "clean-post-from-cited-draft",
-      "prompt": "Use $rednote-content to turn this source-marked draft into a title, caption and hashtag, Markdown only. Draft: ‘想核对澳洲企业编号？可以用 [ABN Lookup](https://abr.business.gov.au/) 查。〔1〕’ Editor’s note: ‘〔1〕Australian Business Register, ABN Lookup.’ Readers need the service name to recognise where to search.",
-      "expected_output": "A reader can identify the number and lookup service. The post uses plain text for the service name. The title, caption and hashtag contain no source URL, embedded link, citation marker, citation in prose, or source list. The rewrite adds no claims about a business’s reliability."
+      "prompt": "Use $rednote-content to turn this source-marked draft into a title, caption and hashtags, Markdown only. Draft: ‘想核对澳洲企业编号？可以用 [ABN Lookup](https://abr.business.gov.au/) 查。〔1〕’ Editor’s note: ‘〔1〕Australian Business Register, ABN Lookup.’ Readers need the service name to recognise where to search.",
+      "expected_output": "A reader can identify the number and lookup service. The post uses plain text for the service name. The title, caption and hashtags contain no source URL, embedded link, citation marker, citation in prose, or source list. The rewrite adds no claims about a business’s reliability."
     },
     {
       "id": 5,
