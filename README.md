@@ -113,7 +113,6 @@ explicitly selected alternative. The Taste skill lives in `taste-skill/`.
 | `scene-distillation-zine-v1-3` | Reinterpret a photo as a minimal illustrated zine poster without retaining photographic material. | “Use $scene-distillation-zine-v1-3 to make an illustrated poster from this photo.” |
 | `scenes-gathered-zine-v1-3` | Combine retained photography, simplified illustration, and a torn-paper edge. | “Use $scenes-gathered-zine-v1-3 to make a paper-collage poster from this photo.” |
 | `scenes-gathered-zine-live-flow-v1-0` | Create a poster and paper-tear Live Photo ZIP, with an optional macOS importer handoff. | “Use $scenes-gathered-zine-live-flow-v1-0 on this photo, ZIP only.” |
-| `video-shotcraft` | Create cinematic product videos using shot recipes, templates, screenshots, motion, and audio. | “Use $video-shotcraft to make a 20-second product promo from this project using the template.” |
 
 The Live Photo workflow also bundles `scenes-gathered-zine-v1-9` under
 `references/static-poster-v1-9/`. It preserves photographic regions and blends them
