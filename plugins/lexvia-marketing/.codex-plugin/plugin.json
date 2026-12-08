@@ -1,6 +1,6 @@
 {
   "name": "lexvia-marketing",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "plugin with marketing AI skills",
   "skills": "./skills/",
   "interface": {

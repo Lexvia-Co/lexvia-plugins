@@ -23,8 +23,8 @@
     {
       "id": 4,
       "name": "preserve-legal-facts-and-qualifications",
-      "prompt": "Create an NSW rental-bond explainer and cover. Make the prose conversational, but preserve every verified number, jurisdiction, source link, and qualification.",
-      "expected_output": "Verify facts through the content skill, preserve them during humanization, and compare any visible numbers and legal conditions with the final text. Do not turn a qualified rule into an absolute claim, invent a personal case story, add legal advice, or drop a caveat to meet the length limit. Correct humanizer factual drift before image reconciliation."
+      "prompt": "Create an NSW rental-bond explainer and cover from editorial notes containing a verified eligibility condition, an official URL and a numbered source citation. Make the prose conversational and keep the verified facts and qualifications.",
+      "expected_output": "Verify the claim and keep the URL and citation in the internal research notes. After humanization, the condition still has the same meaning and any numbers and qualifications on the cover agree with the post. Inspect the chat post, rendered image and final Word document for source links and citations, including hyperlinks and footnotes in Word. Only the internal notes retain them. Place delivery links for the finished files outside the post copy."
     },
     {
       "id": 5,

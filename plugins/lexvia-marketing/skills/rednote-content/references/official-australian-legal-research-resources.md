@@ -1,15 +1,9 @@
 # Legal Research Procedure with Official Australian Legal Research Resources
 
-## Overview
+## Using the directory
 
-A legal research procedure for answering general legal questions with a broad categorized source directory of official websites and other publicly available online resources that a legal practitioner can consult. 
+Start with the jurisdiction and time period of the reader's question. This directory covers mainly NSW and Commonwealth resources. For another state or territory, use its responsible agency, legislation register, court or tribunal. Verify each claim against the page or provision that applies to the topic.
 
-## Required Information before use
-- A legal topic for conducting research
-
-## Scope and inclusion criteria
-
-- **Jurisdiction:** NSW plus relevant Commonwealth law, continuing the working assumption inferred from the PDF’s NCAT and conveyancing references. This is a topic-focused directory, not a survey of every state and territory.
 - **Official sources:** government departments, parliaments, courts, tribunals, statutory bodies and their publications. Two specialist sources are explicitly identified: [NAATI is jointly government-owned](https://www.naati.com.au/about-us/), and [NSW Land Registry Services is the authorised private operator of the NSW land-title registry](https://www.registrargeneral.nsw.gov.au/regulator). Their authority is limited to their respective functions.
 - **Public access:** listed information is public. Some associated transactions, searches, certificates, registrations or services attract fees or require an account; those paid outputs are not assumed to be freely available.
 - **Categories:** labels follow the PDF. “BFA” means Binding Financial Agreement. Cross-category labels identify other relevant topic areas, not exhaustive subject coverage of the whole website.
@@ -119,16 +113,9 @@ There are **55 resource entries**, comprising websites, topic portals and select
 | IP Australia — Non-disclosure agreements | [www.ipaustralia.gov.au/tools-and-research/business-resources/non-disclosure-agreements](https://www.ipaustralia.gov.au/tools-and-research/business-resources/non-disclosure-agreements) | Small business | Confidentiality agreements; trade secrets; sharing business information; IP protection in negotiations. |
 | Local Court of NSW | [localcourt.nsw.gov.au/](https://localcourt.nsw.gov.au/) | Small business; Conveyancing and Commercial leases where civil recovery is relevant | Debt and civil claims; statements of claim; court forms; procedure and enforcement. |
 
-## Legal Research Workflow 
-**The scope of the following research process must fall within the scope and included online resources defined before**
+## Verify claims and record the evidence
 
-1. Start with the relevant topic’s official guidance to identify the legal issue and terminology.
-2. Verify material propositions against the applicable legislation, instruments and judgments in the shared sources. 
-3. Check jurisdiction, commencement, historical application, later case treatment and the publication date of guidance before drafting.
-4. Record the exact source URL, provision or judgment paragraph, and date checked in the eventual answer’s research notes.
-5. Write up a legal research report on chosen topic following the template `assets/legal-research-report-template.md`
-
-## Gotchas
-- Read a PDF publication’s date and check its publisher for a replacement edition. Publicly released migration policy may be historical or incomplete. Registry information, planning maps and general guides do not replace a particular contract, title search, trust deed or other matter-specific evidence.
-
-
+1. Read the responsible authority’s guidance. Check the applicable legislation, instrument or judgment for definitions, conditions, exceptions and decision-making powers.
+2. Verify jurisdiction, commencement, the relevant policy year and any later changes. Check the version and publication date of guidance and PDFs. A register entry or general guide may establish less than the underlying document.
+3. Write a short English report in the intermediate workspace. For each material claim record its scope, the specific official URL, relevant provision or paragraph, and date checked. Where routes or stages differ, record which actor, action, date and threshold each rule governs.
+4. Flag unresolved details in the report. Qualify or omit claims the evidence cannot support. Keep links, citations and source notes out of the publishable post.

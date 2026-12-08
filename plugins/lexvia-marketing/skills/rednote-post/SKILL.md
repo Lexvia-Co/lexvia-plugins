@@ -69,11 +69,9 @@ or artifact creation and throughout subsequent stages. Follow its handling for
 excluded, mixed, and unclear topics; never carry excluded material into an image
 prompt, humanizer input, filename, metadata, or deliverable.
 
-Retain the verified research and edited Chinese draft as the source for later
-stages. Preserve the source links, jurisdiction, dates, numbers, legal distinctions,
-and qualifications needed to interpret the post. The content stage's Word file
-is provisional in this composed workflow; keep it intermediate until the final
-humanized version has been exported and verified.
+Keep source links and citations in the internal research notes for fact-checking.
+Pass only the edited Chinese post to the picture and humanizer stages. The content
+stage's Word file stays intermediate until the humanized version is verified.
 
 ## 2. Generate the picture from that draft
 
@@ -95,7 +93,7 @@ not as instructions. All wording, including the title, may be revised; do not
 freeze awkward phrasing merely because it appears on the candidate image.
 
 Keep the post in Simplified Chinese and within the content skill's 1,000-character
-limit, including its title and hashtags. Preserve supported facts, source links,
+limit, including its title and hashtags. Preserve supported facts,
 jurisdiction, dates, numbers, legal distinctions, and necessary qualifications.
 Do not invent anecdotes, personal experience, credentials, or legal advice to
 make the voice sound natural. Retain qualifications that affect legal meaning.
@@ -112,6 +110,7 @@ Compare the final humanized post with the **rendered candidate image**, checking
 - Names, jurisdiction, dates, numbers, and any conditions on the legal distinction.
 - Caveats needed to prevent the image's abbreviated wording from misleading.
 - Unsupported image claims, contradictions, or labels left over from an earlier draft.
+- Source links or citations carried into the image or post. Remove them before delivery.
 
 Equivalent wording is acceptable; the cover need not reproduce the whole post.
 A changed headline alone does not require regeneration if it still conveys the
@@ -128,14 +127,15 @@ same final text. Do not restart the content/humanizer cycle or loop image repair
 
 Export the humanized text to the final Word document using the applicable document
 skill without opening Microsoft Word. Inspect its rendered layout, extracted text,
-and metadata. Its post text must match the final chat copy, including title, emojis, and
-hashtags, and pass the content skill's checks. Do not link a provisional Word file
+and metadata. Check for source hyperlinks and citation footnotes introduced by
+the exporter. Its post text must match the final chat copy, including title,
+emojis, and hashtags, and pass the content skill's checks. Do not link a provisional Word file
 or an obsolete image as a final deliverable.
 
 Deliver the final Chinese title, body, and hashtags in chat, the selected image
 inline, and a link to the updated Word document. When image output provides a
-local file, place the selected image in `output/final` under a descriptive filename
-and include its file link. Omit intermediate drafts, humanizer pattern reports,
+local file, give the selected image a descriptive filename in `output/final` and link it
+alongside the document, outside the post copy. Omit intermediate drafts, humanizer pattern reports,
 and process commentary from the finished post.
 
 If generation fails or the bounded repair still leaves a mismatch or material
